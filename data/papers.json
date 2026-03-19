@@ -1,0 +1,327 @@
+[
+  {
+    "key": "attention-is-all-you-need",
+    "title": "Attention Is All You Need",
+    "content": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs.",
+    "metadata": {
+      "authors": "Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin",
+      "year": 2017,
+      "venue": "NeurIPS",
+      "topics": ["transformers", "attention", "machine-translation"],
+      "arxiv_id": "1706.03762",
+      "citation_count": 120000
+    }
+  },
+  {
+    "key": "bert",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "content": "We introduce BERT, a new language representation model which stands for Bidirectional Encoder Representations from Transformers. BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. The pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks without substantial task-specific architecture modifications.",
+    "metadata": {
+      "authors": "Devlin, Chang, Lee, Toutanova",
+      "year": 2019,
+      "venue": "NAACL",
+      "topics": ["transformers", "pre-training", "NLP"],
+      "arxiv_id": "1810.04805",
+      "citation_count": 95000
+    }
+  },
+  {
+    "key": "gpt-3",
+    "title": "Language Models are Few-Shot Learners",
+    "content": "We demonstrate that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches. We train GPT-3, an autoregressive language model with 175 billion parameters, and test its performance in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model.",
+    "metadata": {
+      "authors": "Brown, Mann, Ryder, Subbiah, Kaplan, Dhariwal, Neelakantan, Shyam, Sastry, Askell, et al.",
+      "year": 2020,
+      "venue": "NeurIPS",
+      "topics": ["LLMs", "few-shot-learning", "scaling"],
+      "arxiv_id": "2005.14165",
+      "citation_count": 45000
+    }
+  },
+  {
+    "key": "instructgpt",
+    "title": "Training language models to follow instructions with human feedback",
+    "content": "Making language models bigger does not inherently make them better at following a user's intent. We show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through an API, we collect a dataset of labeler demonstrations of the desired model behavior. We then fine-tune GPT-3 using RLHF. The resulting InstructGPT models show improvements in truthfulness and reductions in toxic output generation.",
+    "metadata": {
+      "authors": "Ouyang, Wu, Jiang, Almeida, Wainwright, Mishkin, Zhang, Agarwal, Slama, Ray, et al.",
+      "year": 2022,
+      "venue": "NeurIPS",
+      "topics": ["RLHF", "alignment", "instruction-following"],
+      "arxiv_id": "2203.02155",
+      "citation_count": 12000
+    }
+  },
+  {
+    "key": "rlhf-anthropic",
+    "title": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+    "content": "We apply preference modeling and reinforcement learning from human feedback (RLHF) to finetune language models to act as helpful and harmless assistants. We find this training improves performance on almost all NLP evaluations, and is fully compatible with training for specialized skills such as python coding and summarization. We explore the tension between helpfulness and harmlessness, demonstrating how RLHF training helps navigate this tradeoff.",
+    "metadata": {
+      "authors": "Bai, Jones, Ndousse, Askell, Chen, DasSarma, Drain, Fort, Ganguli, Henighan, et al.",
+      "year": 2022,
+      "venue": "arXiv",
+      "topics": ["RLHF", "alignment", "safety"],
+      "arxiv_id": "2204.05862",
+      "citation_count": 5000
+    }
+  },
+  {
+    "key": "ddpm",
+    "title": "Denoising Diffusion Probabilistic Models",
+    "content": "We present high quality image synthesis results using diffusion probabilistic models, a class of latent variable models inspired by considerations from nonequilibrium thermodynamics. Our best results are obtained by training on a weighted variational bound designed according to a novel connection between diffusion probabilistic models and denoising score matching with Langevin dynamics. Our implementation achieves a FID score of 3.17 on unconditional CIFAR10.",
+    "metadata": {
+      "authors": "Ho, Jain, Abbeel",
+      "year": 2020,
+      "venue": "NeurIPS",
+      "topics": ["diffusion-models", "image-generation", "generative-models"],
+      "arxiv_id": "2006.11239",
+      "citation_count": 15000
+    }
+  },
+  {
+    "key": "stable-diffusion",
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "content": "By decomposing the image formation process into a sequential application of denoising autoencoders, diffusion models achieve state-of-the-art synthesis results on image data. We apply diffusion models in the latent space of powerful pretrained autoencoders. Training diffusion models on such a representation allows for the first time to reach a near-optimal point between complexity reduction and detail preservation, greatly boosting visual fidelity.",
+    "metadata": {
+      "authors": "Rombach, Blattmann, Lorenz, Esser, Ommer",
+      "year": 2022,
+      "venue": "CVPR",
+      "topics": ["diffusion-models", "image-generation", "latent-space"],
+      "arxiv_id": "2112.10752",
+      "citation_count": 18000
+    }
+  },
+  {
+    "key": "rag",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "content": "Large pre-trained language models have been shown to store factual knowledge in their parameters. However, their ability to access and precisely manipulate knowledge is still limited. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) — models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia.",
+    "metadata": {
+      "authors": "Lewis, Perez, Piktus, Petroni, Karpukhin, Goyal, Küttler, Lewis, Yih, Rocktäschel, et al.",
+      "year": 2020,
+      "venue": "NeurIPS",
+      "topics": ["RAG", "retrieval", "knowledge-grounding"],
+      "arxiv_id": "2005.11401",
+      "citation_count": 8000
+    }
+  },
+  {
+    "key": "scaling-laws",
+    "title": "Scaling Laws for Neural Language Models",
+    "content": "We study empirical scaling laws for language model performance on the cross-entropy loss. The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude. Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence.",
+    "metadata": {
+      "authors": "Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei",
+      "year": 2020,
+      "venue": "arXiv",
+      "topics": ["scaling-laws", "LLMs", "compute-efficiency"],
+      "arxiv_id": "2001.08361",
+      "citation_count": 7500
+    }
+  },
+  {
+    "key": "chinchilla",
+    "title": "Training Compute-Optimal Large Language Models",
+    "content": "We investigate the optimal model size and number of tokens for training a transformer language model under a given compute budget. We find that current large language models are significantly undertrained, and that for compute-optimal training, the model size and the number of training tokens should be scaled equally. We train a predicted compute-optimal model, Chinchilla, that uses the same compute budget as Gopher but with 70B parameters and 4x more data, and it uniformly and significantly outperforms Gopher.",
+    "metadata": {
+      "authors": "Hoffmann, Borgeaud, Mensch, Buchatskaya, Cai, Rutherford, Casas, Hendricks, Welbl, Clark, et al.",
+      "year": 2022,
+      "venue": "NeurIPS",
+      "topics": ["scaling-laws", "LLMs", "compute-efficiency"],
+      "arxiv_id": "2203.15556",
+      "citation_count": 6000
+    }
+  },
+  {
+    "key": "clip",
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "content": "State-of-the-art computer vision systems are trained to predict a fixed set of predetermined object categories. We demonstrate that the simple pre-training task of predicting which caption goes with which image is an efficient and scalable way to learn SOTA image representations from scratch on a dataset of 400 million image-text pairs collected from the internet. CLIP models learn to perform a wide set of visual classification tasks during pre-training.",
+    "metadata": {
+      "authors": "Radford, Kim, Hallacy, Ramesh, Goh, Agarwal, Sastry, Askell, Mishkin, Clark, et al.",
+      "year": 2021,
+      "venue": "ICML",
+      "topics": ["vision-language", "contrastive-learning", "zero-shot"],
+      "arxiv_id": "2103.00020",
+      "citation_count": 25000
+    }
+  },
+  {
+    "key": "gpt-4-vision",
+    "title": "GPT-4 Technical Report",
+    "content": "We report the development of GPT-4, a large-scale multimodal model which can accept image and text inputs and produce text outputs. While less capable than humans in many real-world scenarios, GPT-4 exhibits human-level performance on various professional and academic benchmarks. GPT-4 is a Transformer-based model pre-trained to predict the next token in a document, using both publicly available data and data licensed from third-party providers.",
+    "metadata": {
+      "authors": "OpenAI",
+      "year": 2023,
+      "venue": "arXiv",
+      "topics": ["LLMs", "multimodal", "vision-language"],
+      "arxiv_id": "2303.08774",
+      "citation_count": 20000
+    }
+  },
+  {
+    "key": "llama",
+    "title": "LLaMA: Open and Efficient Foundation Language Models",
+    "content": "We introduce LLaMA, a collection of foundation language models ranging from 7B to 65B parameters. We train our models on trillions of tokens, and show that it is possible to train state-of-the-art models using publicly available datasets exclusively, without resorting to proprietary and inaccessible datasets. In particular, LLaMA-13B outperforms GPT-3 (175B) on most benchmarks, and LLaMA-65B is competitive with the best models, Chinchilla-70B and PaLM-540B.",
+    "metadata": {
+      "authors": "Touvron, Lavril, Izacard, Martinet, Lachaux, Lacroix, Rozière, Goyal, Hambro, Azhar, et al.",
+      "year": 2023,
+      "venue": "arXiv",
+      "topics": ["LLMs", "open-source", "efficient-inference"],
+      "arxiv_id": "2302.13971",
+      "citation_count": 15000
+    }
+  },
+  {
+    "key": "flash-attention",
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "content": "Transformers are slow and memory-hungry on long sequences, since the time and memory complexity of self-attention are quadratic in sequence length. We propose FlashAttention, an IO-aware exact attention algorithm that uses tiling to reduce the number of memory reads/writes between GPU high-bandwidth memory and GPU on-chip SRAM. FlashAttention trains Transformers faster than existing baselines: 15% end-to-end wall-clock speedup on BERT-large and 3x speedup on GPT-2.",
+    "metadata": {
+      "authors": "Dao, Fu, Ermon, Rudra, Ré",
+      "year": 2022,
+      "venue": "NeurIPS",
+      "topics": ["efficient-inference", "attention", "GPU-optimization"],
+      "arxiv_id": "2205.14135",
+      "citation_count": 5000
+    }
+  },
+  {
+    "key": "lora",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "content": "We propose Low-Rank Adaptation (LoRA), which freezes the pretrained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. LoRA reduces the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times compared to GPT-3 175B fine-tuned with Adam.",
+    "metadata": {
+      "authors": "Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen",
+      "year": 2022,
+      "venue": "ICLR",
+      "topics": ["efficient-inference", "fine-tuning", "parameter-efficient"],
+      "arxiv_id": "2106.09685",
+      "citation_count": 12000
+    }
+  },
+  {
+    "key": "chain-of-thought",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "content": "We explore how generating a chain of thought — a series of intermediate reasoning steps — significantly improves the ability of large language models to perform complex reasoning. We show that such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain-of-thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting.",
+    "metadata": {
+      "authors": "Wei, Wang, Schuurmans, Bosma, Xia, Chi, Le, Zhou",
+      "year": 2022,
+      "venue": "NeurIPS",
+      "topics": ["prompting", "reasoning", "LLMs"],
+      "arxiv_id": "2201.11903",
+      "citation_count": 9000
+    }
+  },
+  {
+    "key": "constitutional-ai",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "content": "We experiment with methods for training a harmless AI assistant through self-improvement, without any human labels identifying harmful outputs. We first train a supervised learning model from a list of principles, then use RL from AI feedback (RLAIF) where a language model evaluates outputs using constitutional principles. The method produces a harmless but non-evasive assistant that engages with harmful queries by explaining its objections.",
+    "metadata": {
+      "authors": "Bai, Kadavath, Kundu, Askell, Kernion, Jones, Chen, Goldie, Mirhoseini, McKinnon, et al.",
+      "year": 2022,
+      "venue": "arXiv",
+      "topics": ["alignment", "safety", "RLAIF"],
+      "arxiv_id": "2212.08073",
+      "citation_count": 4500
+    }
+  },
+  {
+    "key": "react-agent",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "content": "We explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources. ReAct outperforms state-of-the-art baselines on both interactive decision making and question answering tasks.",
+    "metadata": {
+      "authors": "Yao, Zhao, Yu, Du, Shafran, Narasimhan, Cao",
+      "year": 2023,
+      "venue": "ICLR",
+      "topics": ["agents", "reasoning", "tool-use"],
+      "arxiv_id": "2210.03629",
+      "citation_count": 5500
+    }
+  },
+  {
+    "key": "toolformer",
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "content": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. Toolformer achieves substantially improved zero-shot performance across a variety of downstream tasks, often competitive with much larger models, without sacrificing its core language modeling abilities.",
+    "metadata": {
+      "authors": "Schick, Dwivedi-Yu, Dessì, Raileanu, Lomeli, Hambro, Zettlemoyer, Cancedda, Scialom",
+      "year": 2023,
+      "venue": "NeurIPS",
+      "topics": ["agents", "tool-use", "LLMs"],
+      "arxiv_id": "2302.04761",
+      "citation_count": 4000
+    }
+  },
+  {
+    "key": "dpo",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "content": "We introduce Direct Preference Optimization (DPO), an algorithm that implicitly optimizes the same objective as existing RLHF algorithms but is simple to implement and straightforward to train. DPO is stable, performant, and computationally lightweight, eliminating the need for fitting a reward model, sampling from the LM during fine-tuning, or performing significant hyperparameter tuning. Our experiments show DPO can fine-tune LMs to align with human preferences as well as or better than existing methods.",
+    "metadata": {
+      "authors": "Rafailov, Sharma, Mitchell, Ermon, Manning, Finn",
+      "year": 2023,
+      "venue": "NeurIPS",
+      "topics": ["RLHF", "alignment", "preference-optimization"],
+      "arxiv_id": "2305.18290",
+      "citation_count": 5000
+    }
+  },
+  {
+    "key": "mixture-of-experts",
+    "title": "Mixtral of Experts",
+    "content": "We introduce Mixtral 8x7B, a Sparse Mixture of Experts (SMoE) language model. Mixtral has the same architecture as Mistral 7B, with the difference that each layer is composed of 8 feedforward blocks (experts). For every token, a router network selects two experts to process the current state and combine their outputs. Mixtral outperforms Llama 2 70B on most benchmarks with 6x faster inference and matches or exceeds GPT-3.5 on standard benchmarks.",
+    "metadata": {
+      "authors": "Jiang, Sablayrolles, Roux, Mensch, Savary, Bamford, Chaplot, Casas, Hanna, Bressand, et al.",
+      "year": 2024,
+      "venue": "arXiv",
+      "topics": ["mixture-of-experts", "efficient-inference", "LLMs"],
+      "arxiv_id": "2401.04088",
+      "citation_count": 2000
+    }
+  },
+  {
+    "key": "mamba",
+    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "content": "We introduce a new class of selective state space models that simplify prior architectures while allowing the model to selectively propagate or forget information along the sequence length dimension depending on the current token. Mamba achieves state-of-the-art performance across several modalities including language, audio, and genomics. On language modeling, Mamba-3B outperforms Transformers of the same size and matches Transformers twice its size, both in pretraining and downstream evaluation.",
+    "metadata": {
+      "authors": "Gu, Dao",
+      "year": 2024,
+      "venue": "ICML",
+      "topics": ["state-space-models", "efficient-inference", "sequence-modeling"],
+      "arxiv_id": "2312.00752",
+      "citation_count": 3000
+    }
+  },
+  {
+    "key": "vision-transformer",
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "content": "We show that a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks. When pre-trained on large amounts of data, Vision Transformer (ViT) attains excellent results compared to state-of-the-art convolutional networks while requiring substantially fewer computational resources to train. ViT achieves state-of-the-art on multiple image recognition benchmarks.",
+    "metadata": {
+      "authors": "Dosovitskiy, Beyer, Kolesnikov, Weissenborn, Zhai, Unterthiner, Dehghani, Minderer, Heigold, Gelly, et al.",
+      "year": 2021,
+      "venue": "ICLR",
+      "topics": ["vision-language", "transformers", "image-classification"],
+      "arxiv_id": "2010.11929",
+      "citation_count": 30000
+    }
+  },
+  {
+    "key": "speculative-decoding",
+    "title": "Fast Inference from Transformers via Speculative Decoding",
+    "content": "We introduce speculative decoding, an algorithm for accelerating inference from autoregressive models without changing their outputs. The key idea is to use a smaller, faster draft model to generate candidate token sequences, then verify them in parallel with the larger target model. Our method achieves 2-3x wall-clock speedups for large language model inference with no quality degradation, as the target model's output distribution is preserved exactly.",
+    "metadata": {
+      "authors": "Leviathan, Kalman, Matias",
+      "year": 2023,
+      "venue": "ICML",
+      "topics": ["efficient-inference", "LLMs", "decoding"],
+      "arxiv_id": "2211.17192",
+      "citation_count": 2500
+    }
+  },
+  {
+    "key": "self-instruct",
+    "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+    "content": "Large 'instruction-tuned' language models have demonstrated a remarkable ability to generalize zero-shot to new tasks. However, they depend heavily on human-written instruction data that is limited in quantity, diversity, and creativity. We introduce Self-Instruct, a framework for improving the instruction-following capabilities of pretrained language models by bootstrapping off their own generations. The pipeline generates instruction, input, and output samples from a language model, then filters them before using them to fine-tune the original model.",
+    "metadata": {
+      "authors": "Wang, Kordi, Mishra, Liu, Smith, Khashabi, Hajishirzi",
+      "year": 2023,
+      "venue": "ACL",
+      "topics": ["instruction-following", "data-generation", "alignment"],
+      "arxiv_id": "2212.10560",
+      "citation_count": 3500
+    }
+  }
+]
